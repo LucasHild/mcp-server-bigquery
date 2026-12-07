@@ -5,7 +5,7 @@ description = "A Model Context Protocol server that provides access to BigQuery.
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
- "google-cloud-bigquery==3.47.0",
+ "google-cloud-bigquery==3.47.1",
  "mcp==2.3.0",
 ]
 [[project.authors]]
